@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-miniexcel-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-miniexcel**.
 
 ## Read the README first
 
@@ -15,17 +15,17 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-miniexcel-sample`
-- Solution: `GHLearning.MiniExcelSample.sln`
+- GitHub: `gordon-hung/sample-miniexcel`
+- Solution: `SampleMiniExcel.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleMiniExcel.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.MiniExcelSample.ApiService/GHLearning.MiniExcelSample.ApiService.csproj` (web)
-  - `src/GHLearning.MiniExcelSample.Core/GHLearning.MiniExcelSample.Core.csproj` (library/app)
-  - `src/GHLearning.MiniExcelSample.Repositories/GHLearning.MiniExcelSample.Repositories.csproj` (library/app)
-  - `test/GHLearning.MiniExcelSample.ApiServiceTests/GHLearning.MiniExcelSample.ApiServiceTests.csproj` (tests)
-  - `test/GHLearning.MiniExcelSample.CoreTests/GHLearning.MiniExcelSample.CoreTests.csproj` (tests)
-  - `test/GHLearning.MiniExcelSample.RepositoriesTests/GHLearning.MiniExcelSample.RepositoriesTests.csproj` (tests)
+  - `src/SampleMiniExcel.ApiService/SampleMiniExcel.ApiService.csproj` (web)
+  - `src/SampleMiniExcel.Core/SampleMiniExcel.Core.csproj` (library/app)
+  - `src/SampleMiniExcel.Repositories/SampleMiniExcel.Repositories.csproj` (library/app)
+  - `test/SampleMiniExcel.ApiServiceTests/SampleMiniExcel.ApiServiceTests.csproj` (tests)
+  - `test/SampleMiniExcel.CoreTests/SampleMiniExcel.CoreTests.csproj` (tests)
+  - `test/SampleMiniExcel.RepositoriesTests/SampleMiniExcel.RepositoriesTests.csproj` (tests)
 
 ## Build and test
 

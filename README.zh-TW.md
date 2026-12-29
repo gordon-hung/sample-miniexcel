@@ -1,6 +1,6 @@
-# ghlearning-miniexcel-sample
+# sample-miniexcel
 
-[![.NET](https://github.com/gordon-hung/ghlearning-miniexcel-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-miniexcel-sample/actions/workflows/dotnet.yml) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-miniexcel-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-miniexcel-sample)
+[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel)
 
 [English](README.md) | **繁體中文**
 
@@ -30,9 +30,9 @@ GET /api/RandomUser/Export?results=10
 
 | 專案 | 職責 |
 |---|---|
-| `GHLearning.MiniExcelSample.Core` | `RandomUserRequestHandler`（範本填入）、`IRandomUserHttpClient`、`UserInfo`、`.xlsx` 範本 |
-| `GHLearning.MiniExcelSample.Repositories` | `RandomUserHttpClient`（具名 `HttpClient` `RandomUserApi`）與 randomuser.me 回應模型 |
-| `GHLearning.MiniExcelSample.ApiService` | `RandomUserController`、`Program.cs` |
+| `SampleMiniExcel.Core` | `RandomUserRequestHandler`（範本填入）、`IRandomUserHttpClient`、`UserInfo`、`.xlsx` 範本 |
+| `SampleMiniExcel.Repositories` | `RandomUserHttpClient`（具名 `HttpClient` `RandomUserApi`）與 randomuser.me 回應模型 |
+| `SampleMiniExcel.ApiService` | `RandomUserController`、`Program.cs` |
 | `test/*` | Core、Repository 與 API 測試 |
 
 ## 端點
@@ -49,7 +49,7 @@ GET /api/RandomUser/Export?results=10
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.MiniExcelSample.ApiService
+dotnet run --project src/SampleMiniExcel.ApiService
 ```
 
 測試不會呼叫 randomuser.me：所有請求都由假的 `HttpMessageHandler` 回應。

@@ -1,6 +1,6 @@
-# ghlearning-miniexcel-sample
+# sample-miniexcel
 
-[![.NET](https://github.com/gordon-hung/ghlearning-miniexcel-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-miniexcel-sample/actions/workflows/dotnet.yml) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-miniexcel-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-miniexcel-sample)
+[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -30,9 +30,9 @@ GET /api/RandomUser/Export?results=10
 
 | Project | Responsibility |
 |---|---|
-| `GHLearning.MiniExcelSample.Core` | `RandomUserRequestHandler` (template fill), `IRandomUserHttpClient`, `UserInfo`, the `.xlsx` template |
-| `GHLearning.MiniExcelSample.Repositories` | `RandomUserHttpClient` (named `HttpClient` `RandomUserApi`) and randomuser.me response models |
-| `GHLearning.MiniExcelSample.ApiService` | `RandomUserController`, `Program.cs` |
+| `SampleMiniExcel.Core` | `RandomUserRequestHandler` (template fill), `IRandomUserHttpClient`, `UserInfo`, the `.xlsx` template |
+| `SampleMiniExcel.Repositories` | `RandomUserHttpClient` (named `HttpClient` `RandomUserApi`) and randomuser.me response models |
+| `SampleMiniExcel.ApiService` | `RandomUserController`, `Program.cs` |
 | `test/*` | Core, repository and API tests |
 
 ## Endpoints
@@ -49,7 +49,7 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download). The randomus
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.MiniExcelSample.ApiService
+dotnet run --project src/SampleMiniExcel.ApiService
 ```
 
 The tests never call randomuser.me: a stub `HttpMessageHandler` answers every request.

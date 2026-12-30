@@ -1,6 +1,6 @@
 # sample-miniexcel
 
-[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel)
+[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-miniexcel) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel)
 
 [English](README.md) | **繁體中文**
 

@@ -1,6 +1,6 @@
 # sample-miniexcel
 
-[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-miniexcel) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel)
+[![.NET](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-miniexcel/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-miniexcel) [![NuGet](https://img.shields.io/nuget/v/MiniExcel.svg)](https://www.nuget.org/packages/MiniExcel) [![codecov](https://codecov.io/github/gordon-hung/sample-miniexcel/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-miniexcel) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-miniexcel&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-miniexcel)
 
 [English](README.md) | **繁體中文**
 

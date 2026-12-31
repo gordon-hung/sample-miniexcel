@@ -40,6 +40,16 @@ public class RandomUserRequestHandlerTest
 
 		var cancellationTokenSource = new CancellationTokenSource();
 
-		_ = await sut.Handle(request, cancellationTokenSource.Token);
+		var actual = await sut.Handle(request, cancellationTokenSource.Token);
+
+		using var stream = new MemoryStream(actual);
+		var cells = stream.Query()
+			.Cast<IDictionary<string, object>>()
+			.SelectMany(row => row.Values)
+			.Select(value => value?.ToString())
+			.ToArray();
+		Assert.Contains(userInfo.Username, cells);
+		Assert.Contains(userInfo.Email, cells);
+		Assert.Contains("1946-04-12", cells);
 	}
 }

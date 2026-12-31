@@ -31,7 +31,7 @@ internal class RandomUserRequestHandler(
 		var path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Resources", "RandomUserTemplates.xlsx");
 
 		using var stream = new MemoryStream();
-		stream.SaveAsByTemplate(templatePath: path, value: data);
+		await stream.SaveAsByTemplateAsync(templatePath: path, value: data).ConfigureAwait(false);
 		return stream.ToArray();
 	}
 }
